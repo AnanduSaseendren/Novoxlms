@@ -1,8 +1,11 @@
 import './App.css';
+import Dashboad from './pages/Dashboad';
 
 function App() {
   return (
-    <></>
+    <>
+      <Dashboad/>
+    </>
   );
 }
 
